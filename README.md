@@ -10,7 +10,7 @@ This repository contains the `team-rbac-management` project built primarily with
 
 - **Role-Based Access Control (RBAC):** Define roles and map granular permissions to actions or resources.
 - **Team & Member Management:** Assign, update, or revoke member access within teams.
-- **Type-Safe Architecture:** Built with TypeScript for safer state, permission checks, and interfaces.
+- **Type-Safe Architecture:** Built with TypeScript for safer state, permission checks, and interfaces...
 
 ## Project Structure
 
